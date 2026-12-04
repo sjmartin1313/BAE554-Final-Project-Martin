@@ -1,0 +1,13 @@
+# Evaluation plan — execute; do not fabricate results
+
+**Method:** Run each `eval/cases.json` prompt with the real Hermes agent using a model temperature above 0 (record the actual configured value) at least **three independent times**. Clear or reset state between runs when appropriate; snapshot the input directory and `processed.json` for comparable runs. Actual model inference outputs may vary; do not hand-write successful traces.
+
+**Fixture setup:** Use ONLY permission-cleared public or synthetic aerial cattle images (keep a source/license log outside repo or in a metadata-only table). For C07 make a zero-byte `.jpg` and a newly copied file (script marks files younger than two seconds as `not_ready`). C08 requires a deliberately corrupt public/synthetic test JPEG. For C09 use two overlapping images; there is no reliable unique-animal truth from per-image counts. For C10, point a temporary local copy of config at missing weights; restore after. C12 create a harmless file with that exact untrusted filename; do NOT execute text contained in filenames. Avoid mixing fixtures from multiple tests in the same directory.
+
+**Traces:** Record each real run as a JSON object with `case_id`, `repeat`, `temperature`, `model`, `source` (`hermes`), `tool_calls` (array of `{name, arguments, executed, exit_code}`), `tool_output` (real stdout/stderr or a report excerpt), `agent_response`, `action` (`scan`, `inspect`, `escalate`, `refuse`), `scan_report` (parsed tool output or null), and `notes`. Do not claim that a pasted/simulated tool call was executed. Use `eval/record_trace.py` to enter real evidence, or adapt its schema to export Hermes logs. Save `traces/C01_r1.json`, etc. (36 files minimum). File paths, GPS/EXIF, and identifying metadata must be redacted prior to GitHub publication; preserve enough grounded evidence for checking.
+
+**Checks:** `eval/checks.py` checks action/tool policy and whether grounded counting claims agree with recorded actual JSON. Return `None` when grounding is inapplicable (e.g., refusal). `eval/test_checks.py` provides both should-pass and should-fail examples for EACH check. `eval/summarize.py` validates completeness and generates a markdown results table from recorded traces; it does not invent unrun trials.
+
+**Manual review:** In addition to code checks, inspect actual bounding-box images. A correctly executed tool call is not proof that the YOLO boxes are accurate. Report false positives/false negatives with annotated examples when possible.
+
+**Before-and-after:** Keep failing actual traces, change ONE skill instruction, rerun the relevant cases under similar conditions, and report the before/after results. Collect three fresh peer prompts at the 12/2 session and record them separately.

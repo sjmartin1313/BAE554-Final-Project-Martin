@@ -1,0 +1,36 @@
+# Secrets and local credentials
+.env
+.env.*
+*.key
+*.pem
+*token*
+config/hermes.redacted.yaml.bak
+# Trained weights and datasets
+*.pt
+*.pth
+*.onnx
+*.engine
+*.hef
+*.jpg
+*.jpeg
+*.png
+*.tif
+*.tiff
+*.bmp
+*.webp
+# Local runtime and results
+.venv/
+__pycache__/
+*.pyc
+skill/config.json
+processed.json
+results/
+incoming/
+# Keep trace JSON, but review for paths/metadata before committing
+
+# Complete Hermes exports include system prompts, identifiers and machine paths
+traces/*_raw.json
+traces/*_raw.jsonl
+# Archives and scratch exports
+*.zip
+*.log

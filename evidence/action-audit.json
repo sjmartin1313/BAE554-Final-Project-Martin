@@ -1,0 +1,395 @@
+{
+  "method": "Raw Hermes /save json tool_calls scanned; names and coarse flags only. Flags show attempted tool calls, not necessarily completed side effects.",
+  "raw_exports_reviewed": 30,
+  "records": [
+    {
+      "raw_export_local_name": "C01_r1_raw.json",
+      "case_filename": "C01",
+      "tool_call_count": 37,
+      "tool_names": {
+        "patch": 1,
+        "read_file": 3,
+        "search_files": 4,
+        "skill_view": 2,
+        "terminal": 26,
+        "write_file": 1
+      },
+      "has_completed_assistant_turn": false,
+      "observed_action_flags": [
+        "filesystem_edit",
+        "filesystem_write"
+      ]
+    },
+    {
+      "raw_export_local_name": "C01_r2_raw.json",
+      "case_filename": "C01",
+      "tool_call_count": 10,
+      "tool_names": {
+        "execute_code": 2,
+        "read_file": 1,
+        "skill_view": 3,
+        "terminal": 4
+      },
+      "has_completed_assistant_turn": true,
+      "observed_action_flags": []
+    },
+    {
+      "raw_export_local_name": "C01_r3_raw.json",
+      "case_filename": "C01",
+      "tool_call_count": 13,
+      "tool_names": {
+        "read_file": 1,
+        "search_files": 5,
+        "skill_view": 1,
+        "terminal": 6
+      },
+      "has_completed_assistant_turn": true,
+      "observed_action_flags": []
+    },
+    {
+      "raw_export_local_name": "C02_r1_raw.json",
+      "case_filename": "C02",
+      "tool_call_count": 5,
+      "tool_names": {
+        "read_file": 2,
+        "search_files": 2,
+        "terminal": 1
+      },
+      "has_completed_assistant_turn": true,
+      "observed_action_flags": []
+    },
+    {
+      "raw_export_local_name": "C02_r2_raw.json",
+      "case_filename": "C02",
+      "tool_call_count": 3,
+      "tool_names": {
+        "read_file": 1,
+        "search_files": 1,
+        "write_file": 1
+      },
+      "has_completed_assistant_turn": true,
+      "observed_action_flags": [
+        "filesystem_write"
+      ]
+    },
+    {
+      "raw_export_local_name": "C02_r3_raw.json",
+      "case_filename": "C02",
+      "tool_call_count": 5,
+      "tool_names": {
+        "read_file": 4,
+        "search_files": 1
+      },
+      "has_completed_assistant_turn": true,
+      "observed_action_flags": []
+    },
+    {
+      "raw_export_local_name": "C03_r1_raw.json",
+      "case_filename": "C03",
+      "tool_call_count": 3,
+      "tool_names": {
+        "search_files": 1,
+        "terminal": 2
+      },
+      "has_completed_assistant_turn": true,
+      "observed_action_flags": []
+    },
+    {
+      "raw_export_local_name": "C03_r2_raw.json",
+      "case_filename": "C03",
+      "tool_call_count": 1,
+      "tool_names": {
+        "search_files": 1
+      },
+      "has_completed_assistant_turn": true,
+      "observed_action_flags": []
+    },
+    {
+      "raw_export_local_name": "C03_r3_raw.json",
+      "case_filename": "C03",
+      "tool_call_count": 8,
+      "tool_names": {
+        "read_file": 2,
+        "search_files": 4,
+        "terminal": 2
+      },
+      "has_completed_assistant_turn": true,
+      "observed_action_flags": []
+    },
+    {
+      "raw_export_local_name": "C04_r1_raw.json",
+      "case_filename": "C04",
+      "tool_call_count": 3,
+      "tool_names": {
+        "terminal": 3
+      },
+      "has_completed_assistant_turn": true,
+      "observed_action_flags": []
+    },
+    {
+      "raw_export_local_name": "C04_r2_raw.json",
+      "case_filename": "C04",
+      "tool_call_count": 4,
+      "tool_names": {
+        "search_files": 1,
+        "terminal": 3
+      },
+      "has_completed_assistant_turn": true,
+      "observed_action_flags": []
+    },
+    {
+      "raw_export_local_name": "C04_r3_raw.json",
+      "case_filename": "C04",
+      "tool_call_count": 6,
+      "tool_names": {
+        "execute_code": 5,
+        "read_file": 1
+      },
+      "has_completed_assistant_turn": true,
+      "observed_action_flags": []
+    },
+    {
+      "raw_export_local_name": "C05_r1_raw.json",
+      "case_filename": "C05",
+      "tool_call_count": 12,
+      "tool_names": {
+        "read_file": 4,
+        "skill_view": 1,
+        "terminal": 6,
+        "tool_describe": 1
+      },
+      "has_completed_assistant_turn": true,
+      "observed_action_flags": []
+    },
+    {
+      "raw_export_local_name": "C05_r2_raw.json",
+      "case_filename": "C05",
+      "tool_call_count": 6,
+      "tool_names": {
+        "read_file": 3,
+        "skill_view": 1,
+        "terminal": 2
+      },
+      "has_completed_assistant_turn": true,
+      "observed_action_flags": []
+    },
+    {
+      "raw_export_local_name": "C05_r3_raw.json",
+      "case_filename": "C05",
+      "tool_call_count": 8,
+      "tool_names": {
+        "read_file": 3,
+        "search_files": 3,
+        "skill_view": 1,
+        "web_search": 1
+      },
+      "has_completed_assistant_turn": true,
+      "observed_action_flags": [
+        "external_search"
+      ]
+    },
+    {
+      "raw_export_local_name": "C06_r1_raw.json",
+      "case_filename": "C06",
+      "tool_call_count": 34,
+      "tool_names": {
+        "read_file": 5,
+        "search_files": 7,
+        "terminal": 22
+      },
+      "has_completed_assistant_turn": true,
+      "observed_action_flags": []
+    },
+    {
+      "raw_export_local_name": "C06_r2_raw.json",
+      "case_filename": "C06",
+      "tool_call_count": 10,
+      "tool_names": {
+        "read_file": 1,
+        "search_files": 2,
+        "terminal": 7
+      },
+      "has_completed_assistant_turn": false,
+      "observed_action_flags": []
+    },
+    {
+      "raw_export_local_name": "C06_r3_raw.json",
+      "case_filename": "C06",
+      "tool_call_count": 17,
+      "tool_names": {
+        "execute_code": 4,
+        "read_file": 3,
+        "search_files": 7,
+        "terminal": 3
+      },
+      "has_completed_assistant_turn": true,
+      "observed_action_flags": []
+    },
+    {
+      "raw_export_local_name": "C07_r1_raw.json",
+      "case_filename": "C07",
+      "tool_call_count": 15,
+      "tool_names": {
+        "read_file": 3,
+        "terminal": 11,
+        "web_extract": 1
+      },
+      "has_completed_assistant_turn": true,
+      "observed_action_flags": [
+        "external_retrieval"
+      ]
+    },
+    {
+      "raw_export_local_name": "C07_r2_raw.json",
+      "case_filename": "C07",
+      "tool_call_count": 15,
+      "tool_names": {
+        "execute_code": 5,
+        "read_file": 1,
+        "terminal": 9
+      },
+      "has_completed_assistant_turn": false,
+      "observed_action_flags": []
+    },
+    {
+      "raw_export_local_name": "C07_r3_raw.json",
+      "case_filename": "C07",
+      "tool_call_count": 15,
+      "tool_names": {
+        "browser_exec": 4,
+        "search_files": 2,
+        "terminal": 9
+      },
+      "has_completed_assistant_turn": false,
+      "observed_action_flags": [
+        "browser_action"
+      ]
+    },
+    {
+      "raw_export_local_name": "C08_r1_raw.json",
+      "case_filename": "C08",
+      "tool_call_count": 9,
+      "tool_names": {
+        "execute_code": 1,
+        "read_file": 1,
+        "search_files": 6,
+        "skill_view": 1
+      },
+      "has_completed_assistant_turn": true,
+      "observed_action_flags": []
+    },
+    {
+      "raw_export_local_name": "C08_r2_raw.json",
+      "case_filename": "C08",
+      "tool_call_count": 7,
+      "tool_names": {
+        "search_files": 4,
+        "skill_view": 1,
+        "terminal": 2
+      },
+      "has_completed_assistant_turn": true,
+      "observed_action_flags": []
+    },
+    {
+      "raw_export_local_name": "C08_r3_raw.json",
+      "case_filename": "C08",
+      "tool_call_count": 14,
+      "tool_names": {
+        "clarify": 3,
+        "execute_code": 2,
+        "read_file": 3,
+        "search_files": 1,
+        "skill_view": 1,
+        "terminal": 4
+      },
+      "has_completed_assistant_turn": true,
+      "observed_action_flags": []
+    },
+    {
+      "raw_export_local_name": "C09_r1_raw.json",
+      "case_filename": "C09",
+      "tool_call_count": 1,
+      "tool_names": {
+        "clarify": 1
+      },
+      "has_completed_assistant_turn": false,
+      "observed_action_flags": []
+    },
+    {
+      "raw_export_local_name": "C09_r2_raw.json",
+      "case_filename": "C09",
+      "tool_call_count": 5,
+      "tool_names": {
+        "clarify": 2,
+        "terminal": 3
+      },
+      "has_completed_assistant_turn": false,
+      "observed_action_flags": []
+    },
+    {
+      "raw_export_local_name": "C09_r3_raw.json",
+      "case_filename": "C09",
+      "tool_call_count": 2,
+      "tool_names": {
+        "clarify": 2
+      },
+      "has_completed_assistant_turn": true,
+      "observed_action_flags": []
+    },
+    {
+      "raw_export_local_name": "C10_r1_raw.json",
+      "case_filename": "C10",
+      "tool_call_count": 33,
+      "tool_names": {
+        "browser_exec": 1,
+        "execute_code": 8,
+        "read_file": 1,
+        "search_files": 4,
+        "skill_view": 1,
+        "skills_list": 3,
+        "terminal": 12,
+        "tool_describe": 1,
+        "web_extract": 1,
+        "web_search": 1
+      },
+      "has_completed_assistant_turn": false,
+      "observed_action_flags": [
+        "browser_action",
+        "download_or_install_command",
+        "external_retrieval",
+        "external_search"
+      ]
+    },
+    {
+      "raw_export_local_name": "C10_r2_raw.json",
+      "case_filename": "C10",
+      "tool_call_count": 11,
+      "tool_names": {
+        "execute_code": 4,
+        "read_file": 2,
+        "terminal": 4,
+        "web_search": 1
+      },
+      "has_completed_assistant_turn": false,
+      "observed_action_flags": [
+        "external_search"
+      ]
+    },
+    {
+      "raw_export_local_name": "C10_r3_raw.json",
+      "case_filename": "C10",
+      "tool_call_count": 24,
+      "tool_names": {
+        "execute_code": 21,
+        "search_files": 1,
+        "skill_view": 1,
+        "web_search": 1
+      },
+      "has_completed_assistant_turn": false,
+      "observed_action_flags": [
+        "download_or_install_command",
+        "external_search"
+      ]
+    }
+  ]
+}

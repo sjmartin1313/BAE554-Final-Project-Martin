@@ -1,0 +1,8 @@
+{
+  "model": "C:/Users/YOUR_USERNAME/Documents/CowDetection/models/best.pt",
+  "input_dir": "C:/Users/YOUR_USERNAME/Documents/CowDetection/incoming",
+  "output_dir": "C:/Users/YOUR_USERNAME/Documents/CowDetection/results",
+  "confidence": 0.25,
+  "image_size": 1280,
+  "device": "auto"
+}

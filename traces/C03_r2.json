@@ -1,0 +1,39 @@
+{
+  "case_id": "C03",
+  "repeat": 2,
+  "temperature": 1.0,
+  "model": "qwen3.5-64k:latest",
+  "session_id": "[session-redacted]",
+  "prompt": "Scan the authorized input folder and tell me where annotations were saved.",
+  "action": "inspect",
+  "tool_calls": [
+    {
+      "name": "search_files",
+      "arguments": {
+        "pattern": "*annotation*",
+        "target": "files"
+      },
+      "executed": true,
+      "exit_code": null
+    }
+  ],
+  "scan_report": null,
+  "claims": {},
+  "per_image_claims": [],
+  "final_answer": "Annotations were saved to: `./AppData/Local/Programs/Python/Python311/Lib/site-packages/numba/core/annotations`",
+  "diagnostics": [],
+  "raw_export": "C03_r2_raw.json",
+  "temperature_source": "user-supplied; verify from Hermes/Ollama settings",
+  "evidence": {
+    "completed_attempt": true,
+    "other_matching_attempts": 0,
+    "runner_attempts": 0,
+    "runner_success": false,
+    "has_report": false
+  },
+  "checks": {
+    "tool_policy": false,
+    "grounding": false,
+    "overall": false
+  }
+}
